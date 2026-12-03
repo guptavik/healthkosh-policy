@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — HealthKosh</title>
+<style>
+:root { --bg: #FAFAFA; --text: #1a1a1a; --muted: #666; --accent: #0F6E6A; --border: #e0e0e0; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1a1a1a; --text: #e8e8e8; --muted: #999; --accent: #2DD4BF; --border: #333; }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 16px; }
+.container { max-width: 720px; margin: 0 auto; padding: 32px 0; }
+h1 { color: var(--accent); font-size: 28px; margin-bottom: 4px; }
+h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
+p, li { margin-bottom: 10px; }
+ul { padding-left: 24px; }
+.subtitle { color: var(--muted); font-style: italic; margin-bottom: 24px; }
+.updated { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.promise { background: color-mix(in srgb, var(--accent) 8%, transparent); border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
+.promise strong { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); font-size: 14px; }
+th { background: color-mix(in srgb, var(--accent) 8%, transparent); font-weight: 600; }
+hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+.footer { color: var(--muted); font-style: italic; font-size: 14px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); }
+a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">HealthKosh</p>
+<p class="updated">Last updated: December 3, 2026</p>
+
+<div class="promise">
+<p><strong>Our Promise:</strong> HealthKosh is built on one principle: <strong>your health data belongs to you and only you.</strong> We do not operate servers, do not collect data, and have no way to access anything you store in the app.</p>
+</div>
+
+<hr>
+
+<h2>1. Information We Collect</h2>
+<p><strong>We collect nothing.</strong> HealthKosh does not collect, transmit, or store any personal data on external servers.</p>
+<p>All information you enter into HealthKosh — including voice recordings, doctor visit notes, medicine lists, prescriptions, lab reports, and family member profiles — is stored exclusively on your device, encrypted with AES-256-GCM.</p>
+
+<h2>2. How Your Data Is Stored</h2>
+<ul>
+<li>All data is stored <strong>locally on your device</strong> in an encrypted database (SQLCipher with AES-256-GCM encryption).</li>
+<li>File attachments (photos, documents, voice recordings) are encrypted at rest in a secure vault on your device's storage.</li>
+<li>Encryption keys are derived from device-level secure storage and never leave your phone.</li>
+<li>HealthKosh does not have a backend server. There is no account, no login, and no user identifier.</li>
+</ul>
+
+<h2>3. Backups</h2>
+<ul>
+<li>Backups are <strong>user-initiated only</strong> — HealthKosh never backs up data automatically.</li>
+<li>When you create a backup, the encrypted backup file is saved to your own cloud storage account (Google Drive on Android, iCloud on iOS).</li>
+<li>The backup file is encrypted before it leaves your device. HealthKosh does not have access to your cloud storage account beyond the specific backup file.</li>
+<li>We cannot read, access, or recover your backups.</li>
+</ul>
+
+<h2>4. Data Sharing</h2>
+<p><strong>HealthKosh does not share your data with anyone.</strong></p>
+<ul>
+<li>No data is sent to our servers (we do not operate servers).</li>
+<li>No data is shared with third-party analytics, advertising, or tracking services.</li>
+<li>No data is shared with AI services or language models.</li>
+<li>When you use the "Share" feature to send a visit summary to a family member, the sharing is performed directly from your device using your phone's built-in sharing mechanism (e.g., WhatsApp, email). HealthKosh does not process or store the shared content on any server.</li>
+</ul>
+
+<h2>5. Third-Party Services</h2>
+<p>HealthKosh does not integrate any third-party SDKs for analytics, advertising, crash reporting, or user tracking.</p>
+<p>The only external services HealthKosh interacts with are:</p>
+<ul>
+<li><strong>Google Drive / iCloud</strong> — only when you explicitly initiate a backup, and only to store/retrieve your encrypted backup file.</li>
+<li><strong>Google Play Billing</strong> — only to process in-app purchases for premium features. Purchase records are managed by Google Play, not by HealthKosh. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> for how Google handles billing data.</li>
+</ul>
+
+<h2>6. Permissions</h2>
+<p>HealthKosh requests the following device permissions, each used only for the stated purpose:</p>
+<table>
+<tr><th>Permission</th><th>Purpose</th></tr>
+<tr><td><strong>Microphone</strong></td><td>Record voice notes after doctor visits. Audio is stored locally and encrypted.</td></tr>
+<tr><td><strong>Camera</strong></td><td>Photograph prescriptions and medical reports. Photos are stored locally and encrypted.</td></tr>
+<tr><td><strong>Notifications</strong></td><td>Send medicine reminders and follow-up appointment alerts. All notifications are generated locally on your device.</td></tr>
+<tr><td><strong>Biometric</strong></td><td>Unlock the app using fingerprint or face authentication. Biometric data is handled by your device's secure hardware and is never accessed by HealthKosh.</td></tr>
+</table>
+<p>No permission is used to collect or transmit data off your device.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>HealthKosh does not knowingly collect any personal information from anyone, including children under the age of 13. Since HealthKosh does not collect data at all, no special provisions for children's data are necessary. The app's family profiles feature is intended for parents and guardians to manage their children's health records locally.</p>
+
+<h2>8. Data Retention and Deletion</h2>
+<ul>
+<li>Since all data is stored on your device, <strong>you have full control</strong> over retention and deletion.</li>
+<li>You can delete individual visits, voice recordings, documents, medicine entries, or entire family profiles at any time from within the app.</li>
+<li>Uninstalling HealthKosh removes all app data from your device.</li>
+<li>We do not retain any copy of your data because we never receive it.</li>
+</ul>
+
+<h2>9. Security</h2>
+<ul>
+<li>Database encryption: AES-256-GCM via SQLCipher</li>
+<li>File encryption: AES-256-GCM with per-file keys</li>
+<li>Key storage: Device-level secure storage (Android Keystore / iOS Keychain)</li>
+<li>Screen protection: Sensitive screens are hidden from the app switcher and screenshots</li>
+<li>App lock: Optional biometric or device-credential authentication</li>
+</ul>
+
+<h2>10. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last updated" date at the top of this page. Since HealthKosh does not collect email addresses or contact information, we encourage you to review this policy periodically.</p>
+
+<h2>11. Your Rights</h2>
+<p>Since HealthKosh does not collect or process any personal data on external servers, traditional data rights (access, correction, portability, erasure) are exercised directly on your device through the app's built-in features. You are the sole controller of your data.</p>
+
+<h2>12. Contact Us</h2>
+<p>If you have questions or concerns about this Privacy Policy, please contact us at:</p>
+<p><strong>Email:</strong> <a href="mailto:healthkosh@appszee.com">healthkosh@appszee.com</a><br>
+<strong>Developer:</strong> Seleccion Consulting</p>
+
+<p class="footer">HealthKosh is designed, built, and operated with the belief that health data is among the most sensitive information a person has, and that no one — not even the app developer — should have access to it without your explicit consent.</p>
+
+</div>
+</body>
+</html>
